@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cwt-74-taipei",
+    "title": "CWT-74《台北場》台灣同人誌販售會",
+    "category": "cosplay",
+    "stageLabel": "首日開場",
+    "targetIso": "2026-12-12T10:30:00+08:00",
+    "localTimezone": "Asia/Taipei",
+    "venue": "國立臺灣大學綜合體育館 1F/3F/4F",
+    "city": "台北",
+    "country": "TW",
+    "mapQuery": "國立臺灣大學綜合體育館",
+    "note": "12/12–12/13 雙日舉辦，16:10 截止入場"
+  },
+  {
+    "id": "acosta-ikebukuro-202612",
+    "title": "acosta! @ 池袋太陽城 Cosplay 祭典",
+    "category": "cosplay",
+    "stageLabel": "一般入場",
+    "targetIso": "2026-12-19T10:00:00+09:00",
+    "localTimezone": "Asia/Tokyo",
+    "venue": "池袋陽光城展示廳 B・C・D (Sunshine City)",
+    "city": "東京",
+    "country": "JP",
+    "mapQuery": "Sunshine City Ikebukuro",
+    "note": "12/19–12/20 舉辦，提前入場票 09:30 開放進場"
+  },
+  {
+    "id": "kenshi-yonezu-2026-taipei",
+    "title": "米津玄師 臺北大巨蛋演唱會",
+    "category": "jpop",
+    "stageLabel": "首日開演",
+    "targetIso": "2026-12-26T18:00:00+08:00",
+    "localTimezone": "Asia/Taipei",
+    "venue": "臺北大巨蛋 Taipei Dome",
+    "city": "台北",
+    "country": "TW",
+    "mapQuery": "臺北大巨蛋",
+    "note": "12/26–12/27 連續兩日公演"
+  },
+  {
+    "id": "comic-market-109",
+    "title": "Comic Market 109 (C109) 冬季同人展",
+    "category": "anime",
+    "stageLabel": "Day 1 開場",
+    "targetIso": "2026-12-29T10:30:00+09:00",
+    "localTimezone": "Asia/Tokyo",
+    "venue": "東京國際展示場 Tokyo Big Sight",
+    "city": "東京",
+    "country": "JP",
+    "mapQuery": "Tokyo Big Sight",
+    "note": "12/29–12/31 三日開催，需預先購買入場手環或電子票"
+  },
+  {
+    "id": "yoasobi-asia-tour-taipei",
+    "title": "YOASOBI ASIA TOUR 超惑星 IN TAIPEI",
+    "category": "jpop",
+    "stageLabel": "首日開演",
+    "targetIso": "2027-01-09T18:00:00+08:00",
+    "localTimezone": "Asia/Taipei",
+    "venue": "臺北大巨蛋 Taipei Dome",
+    "city": "台北",
+    "country": "TW",
+    "mapQuery": "臺北大巨蛋",
+    "note": "15:00 開放入場、18:00 開演（1/9–1/10 兩場）"
+  }
+]
