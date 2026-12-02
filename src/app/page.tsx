@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import CountdownDashboard, { EventItem } from '@/components/CountdownDashboard';
+import CountdownDashboard, { EventItem } from '../components/CountdownDashboard';
 
 function getSortedEvents(): EventItem[] {
   const filePath = path.join(process.cwd(), 'data', 'events.json');
